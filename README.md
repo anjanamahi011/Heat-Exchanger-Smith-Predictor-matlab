@@ -12,7 +12,7 @@ First-order-plus-dead-time (FOPDT) model: G(s) = K e^(-θs) / (τs + 1)
 
 | Parameter         | Value                 |
 | ----------------- | --------------------- |
-| Gain K            | 1.5 °C per unit input |
+| Gain K            | 1.5 °C/% valve input  |
 | Time constant τ   | 50 s                  |
 | Delay θ           | 15 s                  |
 | Sensor (RTD) lag  | 5 s                   |
