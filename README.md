@@ -88,6 +88,17 @@ Valve movement caused by sensor noise (standard deviation): PI 0.040, PI + Smith
 | `Heat_Exchanger_Smith_Predictor_Report.pdf`  | Full project report                                       |
 | `fig_nominal.png`, `fig_robustness.png`      | Figures used in this README                               |
 
+## How to run
+
+1. Download or clone this repository and open the folder in MATLAB.
+2. Run `hx_identify.m` to repeat system identification and regenerate `hx_est.mat`.
+3. Run `hx_final2.m` to reproduce the final PI versus Smith predictor comparison and generate `results2.csv`.
+4. Run `hx_check.m` to calculate sensitivity and noise metrics and regenerate the comparison figures.
+
+The supplied `hx_est.mat` file contains the identified model data, so system identification can be skipped when using the provided model.
+
+The scripts use the Control System Toolbox and System Identification Toolbox.
+
 ## Requirements
 
 MATLAB with Control System Toolbox and System Identification Toolbox.
